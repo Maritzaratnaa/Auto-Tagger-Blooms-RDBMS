@@ -2,6 +2,15 @@
 
 Aplikasi web untuk mengelompokkan dan memberi tag soal Sistem Basis Data berbahasa Indonesia ke dalam enam level kognitif Taksonomi Bloom. Aplikasi menggunakan model fine tunned IndoBERT [`shfaly/indobert-blooms-rdbms`](https://huggingface.co/shfaly/indobert-blooms-rdbms).
 
+## Identitas Tim
+
+| Nama | NPM |
+|---|---|
+| Shofy Aliya | 140810230063 |
+| Hanna Evelyn Gultom | 140810230066 |
+| Bunga Adlyna Windasari | 140810230068 |
+| Maritza Ratnamaya N. | 140810230076 |
+
 ## Gunakan aplikasi
 
 Buka versi online di [auto-tagger-blooms-rdbms.streamlit.app](https://auto-tagger-blooms-rdbms.streamlit.app/), atau jalankan aplikasi secara lokal mengikuti petunjuk di bawah.
